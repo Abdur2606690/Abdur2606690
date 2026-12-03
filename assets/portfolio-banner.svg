@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Abdur Rahmaan Amjad — Engineering and research</title>
+  <desc id="desc">A dark editorial banner with a subtle abstract network motif and the words Software Engineering, AI and Machine Learning, and Research.</desc>
+  <defs>
+    <linearGradient id="bg" x1="30" y1="15" x2="1150" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101820"/>
+      <stop offset="1" stop-color="#171A28"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="64" y1="80" x2="540" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65D6C4"/>
+      <stop offset="1" stop-color="#9C9AF7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(340 190 -220 393 1060 38)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6676C8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#6676C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <path d="M0 278.5H1200" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M52 0V320M1148 0V320" stroke="#FFFFFF" stroke-opacity=".035"/>
+  <g opacity=".62" stroke="url(#accent)" stroke-width="1.2">
+    <path d="m846 84 78 46 86-25 76 57-42 76-93 8-61-54-78 13-38-64 72-57Z"/>
+    <path d="m924 130 26 62 84-30m-110 30-78-64m78 64 97 50m-19-171 32 91"/>
+  </g>
+  <g fill="#9C9AF7">
+    <circle cx="846" cy="84" r="3"/><circle cx="924" cy="130" r="3"/><circle cx="1010" cy="105" r="3"/>
+    <circle cx="1086" cy="162" r="3"/><circle cx="1044" cy="238" r="3"/><circle cx="951" cy="246" r="3"/>
+    <circle cx="890" cy="192" r="3"/><circle cx="812" cy="205" r="3"/><circle cx="774" cy="141" r="3"/>
+  </g>
+  <rect x="64" y="64" width="38" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="64" y="118" fill="#EAF1F4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="3">ENGINEERING • RESEARCH • APPLIED AI</text>
+  <text x="64" y="183" fill="#F5F7FA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1.6">Building useful systems.</text>
+  <text x="64" y="220" fill="#B8C3CB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Grounded in software engineering. Curious about intelligent systems.</text>
+  <text x="64" y="287" fill="#82909D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">ABdur RAHMAAN AMJAD  /  ECU • SOFTWARE ENGINEERING</text>
+</svg>
