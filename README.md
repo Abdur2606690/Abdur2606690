@@ -18,29 +18,13 @@ I build AI, data and full-stack products that turn real problems into clear, use
 - **Distributed Banking System:** a three-tier architecture in Python
 - **[Library Management System](https://github.com/Abdur2606690/library-management-system-cpp):** an object-oriented C++ application
 
-### Aerospace and systems engineering
+### Aerospace
 
-- **Aerollton:** founder and research-based engineering consultant, 2024 to 2026
-- **LAX Airport Data Analysis:** an aviation data project
-- **SriLankan Airlines:** Aviation and Airport Management Program, 2023
-
-| Certificate | Provider |
-| --- | --- |
-| Engineering Job Simulation | British Airways, on Forage |
-| Electrical Engineering Job Simulation | GE Aerospace, on Forage |
-| Systems Engineering | MathWorks, on Coursera |
-| Avionics and Aircraft Systems | Coursera |
-| Computational Fluid Mechanics: Airflow Around a Spoiler | Coursera |
-| Rocket Science for Everyone | Yale University, on Coursera |
-
-### Data and cloud certificates
-
-| Certificate | Provider |
-| --- | --- |
-| Data Science Specialization | University of London |
-| The Data Science Profession | University of London, on Coursera |
-| Introduction to Data Science | Cisco Networking Academy |
-| AWS S3 Basics | Coursera |
+- Founded **Aerollton** and worked as its research-based engineering consultant
+- Analysed airport data in the **LAX Airport Data Analysis** project
+- Learned aircraft and electrical engineering through virtual programmes from **British Airways** and **GE Aerospace**
+- Learned airport operations in the **SriLankan Airlines** aviation management programme
+- Studied systems engineering, avionics, airflow simulation and rocket science with **MathWorks**, **Yale** and others
 
 ### Education and awards
 
