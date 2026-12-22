@@ -10,7 +10,11 @@ I build AI, data and full-stack products that turn real problems into clear, use
 
 [Portfolio](https://abdur.online) · [LinkedIn](https://www.linkedin.com/in/abdurrahmaanamjad) · [Certifications](https://abdur.online/certifications)
 
-> **About this account:** this is my second GitHub account, so work from my first account isn't shown here. Most of my current projects are in private repositories.
+> **29 repositories · 24 private · 440+ contributions in the past year**
+>
+> This is my second GitHub account, so earlier work from my first account isn't shown here.
+>
+> Trained in aviation with **SriLankan Airlines**, and **open to engineering opportunities** in software, AI, data and aerospace.
 
 ### Selected work
 
@@ -23,9 +27,9 @@ I build AI, data and full-stack products that turn real problems into clear, use
 ### Aerospace
 
 - Founded **Aerollton** and worked as its research-based engineering consultant
+- Trained in aviation and airport management with **SriLankan Airlines**
 - Analysed airport data in the **LAX Airport Data Analysis** project
 - Learned aircraft and electrical engineering through virtual programmes from **British Airways** and **GE Aerospace**
-- Learned airport operations in the **SriLankan Airlines** aviation management programme
 - Studied systems engineering, avionics, airflow simulation and rocket science with **MathWorks**, **Yale** and others
 
 ### Education and awards
