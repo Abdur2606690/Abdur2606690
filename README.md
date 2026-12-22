@@ -10,6 +10,8 @@ I build AI, data and full-stack products that turn real problems into clear, use
 
 [Portfolio](https://abdur.online) · [LinkedIn](https://www.linkedin.com/in/abdurrahmaanamjad) · [Certifications](https://abdur.online/certifications)
 
+> **About this account:** this is my second GitHub account, so work from my first account isn't shown here. Most of my current projects are in private repositories.
+
 ### Selected work
 
 - **Tea Value Intelligence:** an AI analytics dashboard, built at SpectrifyAI
