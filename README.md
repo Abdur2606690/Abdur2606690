@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/aofua-banner.jpg" alt="Abdur Rahmaan Amjad: redefining engineering possibilities. AOFUA Summer Camp group photo, Tokyo City University, Japan 2026" width="100%" />
+  <img src="./assets/banner.svg" alt="Abdur Rahmaan Amjad: redefining engineering possibilities" width="100%" />
 </div>
 
 # Abdur Rahmaan Amjad
