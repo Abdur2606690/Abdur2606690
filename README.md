@@ -1,59 +1,53 @@
 <div align="center">
-  <img src="./assets/portfolio-banner.svg" alt="Engineering, research and applied AI — building useful systems" width="100%" />
+  <img src="./assets/portfolio-banner.svg" alt="Engineering, research and applied AI: building useful systems" width="100%" />
 </div>
 
-<table>
-  <tr>
-    <td width="168" valign="top">
-      <img src="https://github.com/Abdur2606690.png" alt="Profile photo of Abdur Rahmaan Amjad" width="144" height="144" />
-    </td>
-    <td valign="middle">
-      <h1>Abdur Rahmaan Amjad</h1>
-      <p><strong>Software Engineering graduate</strong><br />AI/ML · Data Science · Research &amp; Innovation</p>
-      <p>Bachelor of Computer Science, majoring in Software Engineering<br />Edith Cowan University</p>
-      <p><a href="https://github.com/Abdur2606690">GitHub profile</a> &nbsp;·&nbsp; <a href="https://github.com/Abdur2606690?tab=repositories">Public repositories</a></p>
-    </td>
-  </tr>
-</table>
+# Abdur Rahmaan Amjad
 
----
+**Data Scientist at SpectrifyAI · Founder of Aerollton · Software Engineering graduate, Edith Cowan University (GPA 3.8)**
 
-## About
+I build AI, data and full-stack products that turn real problems into clear, useful tools, with a strong interest in aerospace.
 
-I’m a Computer Science graduate focused on Software Engineering, with a strong interest in how intelligent systems and research can solve practical problems. I’m building toward work across software engineering, applied AI and machine learning, and data science—grounded in sound design, maintainable implementation, and honest evaluation.
+[Portfolio](https://abdur.online) · [LinkedIn](https://www.linkedin.com/in/abdurrahmaanamjad) · [Certifications](https://abdur.online/certifications)
 
-## Areas of interest
+### Selected work
 
-| Intelligent systems | Engineering | Research |
-| --- | --- | --- |
-| Artificial intelligence & machine learning | Software design and implementation | Research-driven problem solving |
-| Data science & analytics | Full-stack development | Emerging technologies and applied innovation |
+- **Tea Value Intelligence:** an AI analytics dashboard, built at SpectrifyAI
+- **Exvora AI Travel Companion:** research and data analysis lead
+- **Two-Branch CNN:** a deep learning classifier reaching 82.1% F1
+- **Distributed Banking System:** a three-tier architecture in Python
+- **[Library Management System](https://github.com/Abdur2606690/library-management-system-cpp):** an object-oriented C++ application
 
-## Selected project
+### Aerospace and systems engineering
 
-### [Library Book Finder & Management System](https://github.com/Abdur2606690/library-management-system-cpp)
+- **Aerollton:** founder and research-based engineering consultant, 2024 to 2026
+- **LAX Airport Data Analysis:** an aviation data project
+- **SriLankan Airlines:** Aviation and Airport Management Program, 2023
 
-A C++ console application for browsing and managing a book catalogue. Student mode provides read-only search and viewing; librarian mode supports catalogue changes and CSV export. The implementation uses object-oriented components, input validation, exception handling, and CSV-based persistence.
+| Certificate | Provider |
+| --- | --- |
+| Engineering Job Simulation | British Airways, on Forage |
+| Electrical Engineering Job Simulation | GE Aerospace, on Forage |
+| Systems Engineering | MathWorks, on Coursera |
+| Avionics and Aircraft Systems | Coursera |
+| Computational Fluid Mechanics: Airflow Around a Spoiler | Coursera |
+| Rocket Science for Everyone | Yale University, on Coursera |
 
-**Evidence in repository:** C++ source, student/librarian roles, CSV data, validation and exception-handling components.  
-**Status:** Academic project.
+### Data and cloud certificates
 
-This is the public project I can currently recommend most confidently from the repositories reviewed. Other projects that may align with AI/ML and data science are private; I’m leaving them out unless you explicitly approve a public description.
+| Certificate | Provider |
+| --- | --- |
+| Data Science Specialization | University of London |
+| The Data Science Profession | University of London, on Coursera |
+| Introduction to Data Science | Cisco Networking Academy |
+| AWS S3 Basics | Coursera |
 
-## Technical foundation
+### Education and awards
 
-**Programming:** C++  
-**Web:** HTML, CSS, JavaScript  
-**Engineering practices evidenced in public code:** Git, object-oriented design, input validation, exception handling, CSV persistence
+- **BSc Computer Science (Software Engineering)**, Edith Cowan University, GPA 3.8
+- **AOFUA Summer Camp delegate**, Tokyo City University, Japan 2026
+- **Gold medal, Computer Science and Mathematics**, VISKAM 2021
 
-AI/ML, data science, and research are professional interests and growth areas—not claims of verified public project experience in this profile.
+### Tools
 
-## Contact
-
-[GitHub](https://github.com/Abdur2606690)
-
-I have not added LinkedIn, email, or a portfolio URL because I could not verify a suitable public destination. The public website repositories inspected appear to be unfinished, so I have not linked them as a live portfolio.
-
----
-
-<sub>Lightweight by design: no JavaScript, external statistics cards, or animated third-party widgets. Contribution activity and repository details remain available through GitHub’s native profile and repository pages.</sub>
+Python · TypeScript · C++ · SQL · MATLAB · PyTorch · TensorFlow · scikit-learn · Next.js · React · FastAPI · Firebase · AWS · Docker
