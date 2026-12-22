@@ -32,11 +32,14 @@ I build AI, data and full-stack products that turn real problems into clear, use
 - Learned aircraft and electrical engineering through virtual programmes from **British Airways** and **GE Aerospace**
 - Studied systems engineering, avionics, airflow simulation and rocket science with **MathWorks**, **Yale** and others
 
-### Education and awards
+### Education
 
 - **BSc Computer Science (Software Engineering)**, Edith Cowan University, GPA 3.8
 - **AOFUA Summer Camp delegate**, Tokyo City University, Japan 2026
-- **Gold medal, Computer Science and Mathematics**, VISKAM 2021
+
+### In the news
+
+The AOFUA Summer Camp I took part in was featured in [The Okinawa Times](https://www.okinawatimes.co.jp/articles/-/1898094), [University Press Center](https://www.u-presscenter.jp/article/129999) and [Toremaga News](https://news.toremaga.com/politics/admini/4212760.html) in Japan.
 
 ### Tools
 
