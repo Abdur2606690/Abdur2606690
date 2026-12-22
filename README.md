@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/portfolio-banner.svg" alt="Engineering, research and applied AI: building useful systems" width="100%" />
+  <img src="./assets/aofua-banner.jpg" alt="Abdur Rahmaan Amjad: redefining engineering possibilities. AOFUA Summer Camp group photo, Tokyo City University, Japan 2026" width="100%" />
 </div>
 
 # Abdur Rahmaan Amjad
@@ -10,11 +10,11 @@ I build AI, data and full-stack products that turn real problems into clear, use
 
 [Portfolio](https://abdur.online) · [LinkedIn](https://www.linkedin.com/in/abdurrahmaanamjad) · [Certifications](https://abdur.online/certifications)
 
+> **Redefining engineering possibilities** across software, AI, data and aerospace.
+>
 > **29 repositories · 24 private · 440+ contributions in the past year**
 >
-> This is my second GitHub account, so earlier work from my first account isn't shown here.
->
-> Trained in aviation with **SriLankan Airlines**, and **open to engineering opportunities** in software, AI, data and aerospace.
+> Trained in aviation with **SriLankan Airlines**. This is my second GitHub account, so earlier work from my first account isn't shown here.
 
 ### Selected work
 
